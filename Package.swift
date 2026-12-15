@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "PJSIPKit",
-            url: "https://github.com/dial9/pjsip-kit/releases/download/1.1.2/PJSIPKit-1.1.2.xcframework.zip",
-            checksum: "44b9b41128ca55917a6dcfabf6b324eda06b1607fcf0cd2890b0263c6d4c7c5e"
+            url: "https://github.com/dial9/pjsip-kit/releases/download/1.1.4/PJSIPKit-1.1.4.xcframework.zip",
+            checksum: "7c1f095171b7d1df8a553b9c9e35d3a7a645d51b8a336d6e6fddfdf9a6c547d3"
         )
     ]
 )
